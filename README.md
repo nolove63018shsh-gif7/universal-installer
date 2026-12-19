@@ -1,3 +1,4 @@
+▶️ 
 <div align="center">
   <img src="fastlane/metadata/android/en-US/images/icon.png" width="128" height="128" alt="Universal Installer Icon">
   <h1>Universal Installer</h1>
